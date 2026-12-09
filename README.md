@@ -55,4 +55,4 @@ PASS (11, 4)  discriminant -108747291834817861389738629283147145026191047  subgr
 
 1. Append its line to `certificates.txt`. Keep the file free of comments and blank lines so that it can be submitted as it stands.
 2. Run `python3 verifier.py certificates.txt`. Every line must print `PASS`. If the verifier reports that it cannot factor $D$, add a line `D p1 p2 ...` with the prime factors of $D$ to a file `factorizations.txt` next to `certificates.txt`. The verifier checks those numbers and does not trust them.
-3. Add a row to the table above and a file `notes/ℓ-r.md` that says where the field came from and who found it.
+3. Put the pair in the list above, and add a file `notes/ℓ-r.md` that says where the field came from and who found it.
